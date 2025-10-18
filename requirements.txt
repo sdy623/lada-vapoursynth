@@ -1,0 +1,8 @@
+numpy
+opencv-python
+cupy
+vapoursynth
+lada
+torch
+scikit-image
+Pillow

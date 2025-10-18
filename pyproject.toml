@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lada-vapoursynth"
+version = "0.1.0"
+description = "VapourSynth plugin wrapper for Lada library"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+    {name = "Lada Team"}
+]
+keywords = ["vapoursynth", "video", "mosaic", "lada"]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Multimedia :: Video",
+]
+
+dependencies = [
+    "vapoursynth>=61",
+    "torch",
+    "torchvision",
+    "numpy",
+    "opencv-python",
+    "tqdm",
+    "Pillow",
+    "lada",
+    # Lada Private Package 
+    # Please install lada package from local source during development: cd ../lada && pip install -e .
+]
+
+[project.urls]
+Homepage = "https://github.com/ladaapp/lada-vapoursynth"
+Repository = "https://github.com/ladaapp/lada-vapoursynth"
+Documentation = "https://github.com/ladaapp/lada-vapoursynth/blob/main/README.md"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
